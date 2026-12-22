@@ -1,0 +1,17 @@
+{
+ "name": "rp_black_drops",
+ "group": "ROBOT_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "return clearly above the random episode",
+ "metric": "mean return, last 3 episodes",
+ "value": -1322.3909,
+ "chance": -1593.8212,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.028,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-22 13:28",
+ "notes": "Black-DROPS: GP model + CMA-ES policy search on model roll-outs (black-box, noise-robust); Workshop: own pendulum, own small CMA-ES, 20 roll-outs per evaluation; returns [np.float64(-1593.8), np.float64(-1354.5), np.float64(-1487.1), np.float64(-1366.6), np.float64(-1235.8), np.float64(-1301.8), np.float64(-1500.2), np.float64(-1361.7), np.float64(-1605.3), np.float64(-1355.3), np.float64(-1472.8), np.float64(-1333.9), np.float64(-1160.4)]; seed 777"
+}
